@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-labelledby="title desc">
+  <title id="title">Transformer: attention is all you need</title>
+  <desc id="desc">霓虹故障色偏标题横幅：Transformer: attention is all you need。</desc>
+
+  <defs>
+    <radialGradient id="tt-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF2E88" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FF2E88" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="tt-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.02"/>
+    </pattern>
+  </defs>
+
+  <path d="M 16 0 H 1184 L 1200 16 V 94 L 1184 110 H 16 L 0 94 V 16 Z" fill="#0B0B14" stroke="#00E5FF" stroke-opacity="0.2"/>
+  <circle cx="1050" cy="55" r="260" fill="url(#tt-glow)"/>
+
+  <text x="53.5" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="800" fill="#FF2E88" opacity="0.6">Transformer: attention is all you need</text>
+  <text x="58.5" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="800" fill="#00E5FF" opacity="0.6">Transformer: attention is all you need</text>
+  <text x="56" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="44" font-weight="800" fill="#EAEAF5">Transformer: attention is all you need</text>
+
+  <rect width="1200" height="110" fill="url(#tt-scan)"/>
+</svg>

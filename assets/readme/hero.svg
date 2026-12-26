@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">kobeh — AI 应用工程 · 赛博朋克主页</title>
+  <desc id="desc">霓虹 HUD 风格头图：kobeh。座右铭：思多乱其志，行者皆披靡；知是行之始，行胜万般知。右侧为技术核心芯片：AI、后端、前端、工程化四个领域节点环绕中央核心。</desc>
+
+  <defs>
+    <radialGradient id="glow-magenta" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF2E88" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FF2E88" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-cyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.025"/>
+    </pattern>
+    <clipPath id="floor-clip">
+      <rect x="0" y="320" width="1200" height="110"/>
+    </clipPath>
+  </defs>
+
+  <path d="M 24 0 H 1176 L 1200 24 V 406 L 1176 430 H 24 L 0 406 V 24 Z" fill="#0B0B14" stroke="#00E5FF" stroke-opacity="0.35"/>
+  <circle cx="960" cy="70" r="280" fill="url(#glow-magenta)"/>
+  <circle cx="180" cy="400" r="320" fill="url(#glow-cyan)"/>
+
+  <g id="grid-floor" clip-path="url(#floor-clip)" stroke="#00E5FF" stroke-opacity="0.10">
+    <line x1="0" y1="336" x2="1200" y2="336"/>
+    <line x1="0" y1="356" x2="1200" y2="356"/>
+    <line x1="0" y1="382" x2="1200" y2="382"/>
+    <line x1="0" y1="414" x2="1200" y2="414"/>
+    <line x1="600" y1="320" x2="-150" y2="430"/>
+    <line x1="600" y1="320" x2="120" y2="430"/>
+    <line x1="600" y1="320" x2="360" y2="430"/>
+    <line x1="600" y1="320" x2="600" y2="430"/>
+    <line x1="600" y1="320" x2="840" y2="430"/>
+    <line x1="600" y1="320" x2="1080" y2="430"/>
+    <line x1="600" y1="320" x2="1350" y2="430"/>
+  </g>
+
+  <g id="title-block">
+    <text x="56" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" letter-spacing="3" fill="#00E5FF">SYS://PROFILE · APPLIED AI ENGINEERING</text>
+
+    <text x="53" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="76" font-weight="800" fill="#FF2E88" opacity="0.65">kobeh</text>
+    <text x="59" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="76" font-weight="800" fill="#00E5FF" opacity="0.65">kobeh</text>
+    <text x="56" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="76" font-weight="800" fill="#EAEAF5">kobeh</text>
+
+    <text x="56" y="202" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26" fill="#C9C9DE">思多乱其志，行者皆披靡</text>
+    <text x="56" y="238" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26" fill="#C9C9DE">知是行之始，行胜万般知</text>
+    <line x1="56" y1="256" x2="420" y2="256" stroke="#FF2E88" stroke-width="6" stroke-opacity="0.22"/>
+    <line x1="56" y1="256" x2="420" y2="256" stroke="#FF2E88" stroke-width="2"/>
+
+    <text x="56" y="292" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#8A8AA3">LLM · RAG · AGENTS · FULL-STACK</text>
+
+    <path d="M 64 316 H 296 L 304 324 V 348 H 56 V 324 Z" fill="#12121F" stroke="#FCEE0A" stroke-opacity="0.8"/>
+    <circle cx="76" cy="332" r="4" fill="#FCEE0A"/>
+    <text x="90" y="338" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="#FCEE0A">STATUS: OPEN_TO_COLLAB</text>
+  </g>
+
+  <g id="stack-core" transform="translate(700 60)">
+    <path d="M 20 0 H 424 L 444 20 V 290 L 424 310 H 20 L 0 290 V 20 Z" fill="#12121F" fill-opacity="0.92" stroke="#00E5FF" stroke-width="6" stroke-opacity="0.18"/>
+    <path d="M 20 0 H 424 L 444 20 V 290 L 424 310 H 20 L 0 290 V 20 Z" fill="none" stroke="#00E5FF" stroke-width="1.5"/>
+
+    <text x="18" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#00E5FF">STACK-CORE // kobeh</text>
+    <circle cx="416" cy="22" r="4" fill="#FF2E88"/>
+
+    <g id="core-scene" transform="translate(16 44)">
+      <rect width="412" height="220" fill="#0B0B14"/>
+      <path d="M 8 24 V 14 L 14 8 H 24" fill="none" stroke="#FCEE0A" stroke-width="2"/>
+      <path d="M 404 196 V 206 L 398 212 H 388" fill="none" stroke="#FCEE0A" stroke-width="2"/>
+
+      <path d="M 176 60 L 60 36" stroke="#00E5FF" stroke-width="1.5" stroke-opacity="0.7"/>
+      <path d="M 236 60 L 352 36" stroke="#00FF9F" stroke-width="1.5" stroke-opacity="0.7"/>
+      <path d="M 176 160 L 60 184" stroke="#FCEE0A" stroke-width="1.5" stroke-opacity="0.7"/>
+      <path d="M 236 160 L 352 184" stroke="#BD00FF" stroke-width="1.5" stroke-opacity="0.7"/>
+
+      <path d="M 176 60 H 236 L 256 80 V 140 L 236 160 H 176 L 156 140 V 80 Z" fill="#0B0B14" stroke="#00E5FF" stroke-width="6" stroke-opacity="0.22"/>
+      <path d="M 176 60 H 236 L 256 80 V 140 L 236 160 H 176 L 156 140 V 80 Z" fill="none" stroke="#00E5FF" stroke-width="2"/>
+      <circle cx="206" cy="110" r="20" fill="none" stroke="#FF2E88" stroke-width="5" stroke-opacity="0.25"/>
+      <circle cx="206" cy="110" r="20" fill="none" stroke="#FF2E88" stroke-width="2"/>
+      <circle cx="206" cy="110" r="7" fill="#FF2E88"/>
+
+      <circle cx="60" cy="36" r="10" fill="#00E5FF" fill-opacity="0.2" stroke="#00E5FF" stroke-width="2"/>
+      <text x="60" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#00E5FF">AI</text>
+      <circle cx="352" cy="36" r="10" fill="#00FF9F" fill-opacity="0.2" stroke="#00FF9F" stroke-width="2"/>
+      <text x="352" y="62" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#00FF9F">FE</text>
+      <circle cx="60" cy="184" r="10" fill="#FCEE0A" fill-opacity="0.2" stroke="#FCEE0A" stroke-width="2"/>
+      <text x="60" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#FCEE0A">BE</text>
+      <circle cx="352" cy="184" r="10" fill="#BD00FF" fill-opacity="0.2" stroke="#BD00FF" stroke-width="2"/>
+      <text x="352" y="166" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#BD00FF">OPS</text>
+    </g>
+
+    <text x="18" y="296" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#8A8AA3">16 MODULES · 4 DOMAINS · FULL-STACK</text>
+  </g>
+
+  <rect width="1200" height="430" fill="url(#scan)"/>
+</svg>

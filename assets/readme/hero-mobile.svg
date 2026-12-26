@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="560" viewBox="0 0 600 560" role="img" aria-labelledby="title desc">
+  <title id="title">kobeh — AI 应用工程</title>
+  <desc id="desc">霓虹 HUD 风格头图移动版：kobeh。座右铭：思多乱其志，行者皆披靡；知是行之始，行胜万般知。技术核心芯片环绕 AI、后端、前端、工程化四个领域节点。</desc>
+
+  <defs>
+    <radialGradient id="m-glow-magenta" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF2E88" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#FF2E88" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="m-scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.025"/>
+    </pattern>
+  </defs>
+
+  <path d="M 18 0 H 582 L 600 18 V 542 L 582 560 H 18 L 0 542 V 18 Z" fill="#0B0B14" stroke="#00E5FF" stroke-opacity="0.35"/>
+  <circle cx="480" cy="60" r="220" fill="url(#m-glow-magenta)"/>
+
+  <g id="m-title">
+    <text x="32" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" letter-spacing="2" fill="#00E5FF">SYS://PROFILE</text>
+    <text x="29.5" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="52" font-weight="800" fill="#FF2E88" opacity="0.65">kobeh</text>
+    <text x="34.5" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="52" font-weight="800" fill="#00E5FF" opacity="0.65">kobeh</text>
+    <text x="32" y="116" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="52" font-weight="800" fill="#EAEAF5">kobeh</text>
+    <text x="32" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" fill="#C9C9DE">思多乱其志，行者皆披靡</text>
+    <text x="32" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" fill="#C9C9DE">知是行之始，行胜万般知</text>
+    <line x1="32" y1="206" x2="360" y2="206" stroke="#FF2E88" stroke-width="5" stroke-opacity="0.22"/>
+    <line x1="32" y1="206" x2="360" y2="206" stroke="#FF2E88" stroke-width="2"/>
+    <text x="32" y="238" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#8A8AA3">LLM · RAG · AGENTS · FULL-STACK</text>
+  </g>
+
+  <g id="m-core" transform="translate(32 252)">
+    <path d="M 14 0 H 522 L 536 14 V 266 L 522 280 H 14 L 0 266 V 14 Z" fill="#12121F" fill-opacity="0.92" stroke="#00E5FF" stroke-width="5" stroke-opacity="0.18"/>
+    <path d="M 14 0 H 522 L 536 14 V 266 L 522 280 H 14 L 0 266 V 14 Z" fill="none" stroke="#00E5FF" stroke-width="1.5"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#00E5FF">STACK-CORE // kobeh</text>
+    <circle cx="512" cy="20" r="4" fill="#FF2E88"/>
+
+    <g transform="translate(16 40)">
+      <rect width="504" height="196" fill="#0B0B14"/>
+      <path d="M 8 22 V 14 L 14 8 H 22" fill="none" stroke="#FCEE0A" stroke-width="2"/>
+      <path d="M 496 174 V 182 L 490 188 H 482" fill="none" stroke="#FCEE0A" stroke-width="2"/>
+
+      <path d="M 216 52 L 72 30" stroke="#00E5FF" stroke-width="1.5" stroke-opacity="0.7"/>
+      <path d="M 288 52 L 432 30" stroke="#00FF9F" stroke-width="1.5" stroke-opacity="0.7"/>
+      <path d="M 216 144 L 72 166" stroke="#FCEE0A" stroke-width="1.5" stroke-opacity="0.7"/>
+      <path d="M 288 144 L 432 166" stroke="#BD00FF" stroke-width="1.5" stroke-opacity="0.7"/>
+
+      <path d="M 216 52 H 288 L 308 72 V 124 L 288 144 H 216 L 196 124 V 72 Z" fill="#0B0B14" stroke="#00E5FF" stroke-width="5" stroke-opacity="0.22"/>
+      <path d="M 216 52 H 288 L 308 72 V 124 L 288 144 H 216 L 196 124 V 72 Z" fill="none" stroke="#00E5FF" stroke-width="2"/>
+      <circle cx="252" cy="98" r="22" fill="none" stroke="#FF2E88" stroke-width="5" stroke-opacity="0.25"/>
+      <circle cx="252" cy="98" r="22" fill="none" stroke="#FF2E88" stroke-width="2"/>
+      <circle cx="252" cy="98" r="8" fill="#FF2E88"/>
+
+      <circle cx="72" cy="30" r="11" fill="#00E5FF" fill-opacity="0.2" stroke="#00E5FF" stroke-width="2"/>
+      <text x="72" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#00E5FF">AI</text>
+      <circle cx="432" cy="30" r="11" fill="#00FF9F" fill-opacity="0.2" stroke="#00FF9F" stroke-width="2"/>
+      <text x="432" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#00FF9F">FE</text>
+      <circle cx="72" cy="166" r="11" fill="#FCEE0A" fill-opacity="0.2" stroke="#FCEE0A" stroke-width="2"/>
+      <text x="72" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#FCEE0A">BE</text>
+      <circle cx="432" cy="166" r="11" fill="#BD00FF" fill-opacity="0.2" stroke="#BD00FF" stroke-width="2"/>
+      <text x="432" y="146" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#BD00FF">OPS</text>
+    </g>
+
+    <text x="16" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#8A8AA3">16 MODULES · 4 DOMAINS · FULL-STACK</text>
+  </g>
+
+  <rect width="600" height="560" fill="url(#m-scan)"/>
+</svg>
